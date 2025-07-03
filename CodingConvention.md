@@ -35,7 +35,7 @@ activity_, fragment_, item_, view_ 등의 접두사를 사용하여 용도를 �
 
 colors.xml, strings.xml, dimens.xml, styles.xml, themes.xml 등 표준 이름 사용.
 
-### 기타 권장 사항
+## 기타 권장 사항
 
 - 항상 커밋 전에 코드 정렬할 것.
 
