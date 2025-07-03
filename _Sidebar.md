@@ -1,6 +1,6 @@
 # 프로젝트 문서
 
-* [개요](https://github.com/0508gyhun/Barrier-Free-Restaurant.wiki.git)
+* [개요](CodingConvention)
 * [설치 가이드](https://github.com/0508gyhun/Barrier-Free-Restaurant.wiki.git)
 * [시작하기](Getting-Started)
 
