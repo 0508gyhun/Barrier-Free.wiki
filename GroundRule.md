@@ -7,5 +7,5 @@
 - 50분 학습하고 10분씩 휴식하기
 
 ## 프로젝트 관리
-- kanbas project, github issue, PR
+- kanban project, github issue, PR
 - 새로운 기술 도입 전 wiki에 기술분석 문서화
