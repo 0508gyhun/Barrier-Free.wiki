@@ -1,13 +1,16 @@
-# 프로젝트 문서
+## 프로젝트 운영/관리
 
-* [개요](CodingConvention)
-* [설치 가이드](https://github.com/0508gyhun/Barrier-Free-Restaurant.wiki.git)
-* [시작하기](Getting-Started)
+* [개요](Home)
+* [Daily Scrum](DailyScrum)
 
 ---
 
-# 개발 가이드
+## 개발 가이드
 
-* [API 문서](API-Documentation)
-* [테스트 방법](How-to-Test)
-* [코드 컨벤션](Code-Convention)
+* [그라운드 룰](GroundRule)
+* [코딩 컨벤션](CodingConvention)
+
+---
+
+## 기술 문서/이슈 관리
+* [기술 검토 사항](기술검토사항)
