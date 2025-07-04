@@ -1,7 +1,7 @@
 ## 프로젝트 운영/관리
 
 * [개요](Home)
-* [Daily Scrum](Daily Scrum)
+* [Daily Scrum](Daily-Scrum)
 
 ---
 
