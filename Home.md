@@ -1,1 +1,1 @@
-Welcome to the Barrier-Free-Restaurant wiki!
+Welcome to the Barrier-Free wiki!
